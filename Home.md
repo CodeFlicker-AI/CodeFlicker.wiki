@@ -1,1 +1,1 @@
-Welcome to the kwaicode wiki!
+Welcome to the CodeFlicker wiki!
